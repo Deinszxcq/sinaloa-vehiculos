@@ -59,7 +59,7 @@ const vehicles = [
     "name": "'67 Shelby GT500 Eleanor",
     "mod": "'67 Shelby GT500 + Eleanor",
     "id": "67gt500e",
-    "speed": 190,
+    "speed": 160,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3026723485",
     "img": "https://images.steamusercontent.com/ugc/2005844571125338398/D1D841FD62F24D287B4DC9B28DF6AFE410C65888/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false"
   },
