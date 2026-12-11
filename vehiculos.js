@@ -43,7 +43,7 @@ const vehicles = [
     "name": "'65 Pontiac Banshee Experimental",
     "mod": "'65 Pontiac Banshee",
     "id": "65bansheeXP",
-    "speed": 147,
+    "speed": 162,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3566868353",
     "img": ""
   },
@@ -51,7 +51,7 @@ const vehicles = [
     "name": "'67 Shelby GT500",
     "mod": "'67 Shelby GT500 + Eleanor",
     "id": "67gt500",
-    "speed": 143,
+    "speed": 156,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3026723485",
     "img": "https://images.steamusercontent.com/ugc/2005844571125338398/D1D841FD62F24D287B4DC9B28DF6AFE410C65888/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false"
   },
@@ -59,7 +59,7 @@ const vehicles = [
     "name": "'67 Shelby GT500 Eleanor",
     "mod": "'67 Shelby GT500 + Eleanor",
     "id": "67gt500e",
-    "speed": 170,
+    "speed": 190,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3026723485",
     "img": "https://images.steamusercontent.com/ugc/2005844571125338398/D1D841FD62F24D287B4DC9B28DF6AFE410C65888/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false"
   },
@@ -83,7 +83,7 @@ const vehicles = [
     "name": "'69 Chevrolet Camaro SS - The Big Bad Wolf",
     "mod": "'69 Chevrolet Camaro",
     "id": "69camaroSSnomad",
-    "speed": 145,
+    "speed": 163,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2991201484",
     "img": "https://images.steamusercontent.com/ugc/2010342134966247928/1E04E836E41C6AE81E2DF8693EADCA7E837ECCAC/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false"
   },
@@ -107,7 +107,7 @@ const vehicles = [
     "name": "'69 Dodge Charger RT",
     "mod": "'69 Dodge Charger",
     "id": "69chargerRT",
-    "speed": 140,
+    "speed": 153,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3631989559",
     "img": "https://images.steamusercontent.com/ugc/11443403421001564463/29E91DAA4277691234284BC656AC1A0A1BAE8E4B/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false"
   },
@@ -115,7 +115,7 @@ const vehicles = [
     "name": "'69 Dodge HEMI Charger 500",
     "mod": "'69 Dodge Charger",
     "id": "69charger500",
-    "speed": 145,
+    "speed": 180,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3631989559",
     "img": "https://images.steamusercontent.com/ugc/11443403421001564463/29E91DAA4277691234284BC656AC1A0A1BAE8E4B/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false"
   },
@@ -123,7 +123,7 @@ const vehicles = [
     "name": "'69 Dodge Charger Daytona",
     "mod": "'69 Dodge Charger",
     "id": "69chargerDaytona",
-    "speed": 150,
+    "speed": 200,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3631989559",
     "img": "https://images.steamusercontent.com/ugc/11443403421001564463/29E91DAA4277691234284BC656AC1A0A1BAE8E4B/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false"
   },
@@ -155,7 +155,7 @@ const vehicles = [
     "name": "'69 Ford Mustang BOSS 429",
     "mod": "'69 Ford Mustang",
     "id": "69fordMustangBoss429",
-    "speed": 144,
+    "speed": 160,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3756938756",
     "img": ""
   },
@@ -163,7 +163,7 @@ const vehicles = [
     "name": "'69 Ford Mustang The Big Chief ",
     "mod": "'69 Ford Mustang",
     "id": "69fordMustangTBC",
-    "speed": 145,
+    "speed": 168,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3756938756",
     "img": ""
   },
@@ -171,7 +171,7 @@ const vehicles = [
     "name": "'69 Ford Mustang Ultimate Big Chief",
     "mod": "'69 Ford Mustang",
     "id": "69fordMustangUBC",
-    "speed": 149,
+    "speed": 182,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3756938756",
     "img": ""
   },
@@ -187,7 +187,7 @@ const vehicles = [
     "name": "'70 Buick GSX 455",
     "mod": "'70 Buick GS/X 455",
     "id": "70buickGSX455",
-    "speed": 145,
+    "speed": 161,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3846879969",
     "img": ""
   },
@@ -211,7 +211,7 @@ const vehicles = [
     "name": "'70 Dodge Challenger T\\/A",
     "mod": "'70 Dodge Challenger",
     "id": "70dodgeTA",
-    "speed": 145,
+    "speed": 158,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2873290424",
     "img": "https://images.steamusercontent.com/ugc/1799775776169107343/40797401338F3379A5AD865AA5FA684B5E876962/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false"
   },
@@ -219,7 +219,7 @@ const vehicles = [
     "name": "'70 Dodge Challenger O\\/P",
     "mod": "'70 Dodge Challenger",
     "id": "70dodgeOP",
-    "speed": 147,
+    "speed": 166,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2873290424",
     "img": "https://images.steamusercontent.com/ugc/1799775776169107343/40797401338F3379A5AD865AA5FA684B5E876962/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false"
   },
@@ -227,7 +227,7 @@ const vehicles = [
     "name": "'70 Dodge Challenger Police",
     "mod": "'70 Dodge Challenger",
     "id": "70dodgePD",
-    "speed": 147,
+    "speed": 164,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2873290424",
     "img": "https://images.steamusercontent.com/ugc/1799775776169107343/40797401338F3379A5AD865AA5FA684B5E876962/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false"
   },
@@ -259,7 +259,7 @@ const vehicles = [
     "name": "'77 Pontiac Firebird Trans Am",
     "mod": "'77 Pontiac Firebird",
     "id": "77firebirdTA",
-    "speed": 148,
+    "speed": 169,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3346905070",
     "img": "https://images.steamusercontent.com/ugc/2493396646169206573/6E166E357D2CD5B148A5E79F57CBC0145A6AF2FB/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false"
   },
@@ -299,7 +299,7 @@ const vehicles = [
     "name": "'79 Lamborghini Countach LP400S",
     "mod": "'78 Lamborghini Countach",
     "id": "78lamboCountachLP400Scb",
-    "speed": 146,
+    "speed": 190,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3726526329",
     "img": ""
   },
@@ -339,7 +339,7 @@ const vehicles = [
     "name": "Time Machine",
     "mod": "'81 DeLorean DMC-12",
     "id": "81deloreanDMC12BTTF",
-    "speed": 142,
+    "speed": 160,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3253385114",
     "img": "https://images.steamusercontent.com/ugc/2461858768670855403/E79D290977C03B2859949D5BA4A79D0C29FD3A9B/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false"
   },
@@ -427,7 +427,7 @@ const vehicles = [
     "name": "'82 Porsche 911 RWB",
     "mod": "'82 Porsche 911",
     "id": "82porsche911rwb",
-    "speed": 150,
+    "speed": 190,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3379334330",
     "img": "https://images.steamusercontent.com/ugc/54702617429256582/D5D690AB82284F56B40FDF25E4320F51D3E6182F/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false"
   },
@@ -451,7 +451,7 @@ const vehicles = [
     "name": "'84 Chevrolet Corvette C4",
     "mod": "'84 Chevrolet Corvette",
     "id": "84corvetteC4",
-    "speed": 144,
+    "speed": 155,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3684254299",
     "img": "https://images.steamusercontent.com/ugc/15894830179120663673/DB476D6D603437E4973A5A9C337683D1E0489CC4/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false"
   },
@@ -459,7 +459,7 @@ const vehicles = [
     "name": "'93 Chevrolet Corvette C4",
     "mod": "'84 Chevrolet Corvette",
     "id": "93corvetteC4",
-    "speed": 149,
+    "speed": 180,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3684254299",
     "img": "https://images.steamusercontent.com/ugc/15894830179120663673/DB476D6D603437E4973A5A9C337683D1E0489CC4/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false"
   },
@@ -587,7 +587,7 @@ const vehicles = [
     "name": "'93 Mazda RX-7 (JM1FD)",
     "mod": "'93 Mazda RX-7 (JM1FD)",
     "id": "kg93rx7fd",
-    "speed": 148,
+    "speed": 180,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2913313821",
     "img": "https://images.steamusercontent.com/ugc/2056489234183986875/9762E80F4A37AA1BE05361CF094D2B9156A7B1CA/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false"
   },
@@ -603,7 +603,7 @@ const vehicles = [
     "name": "'95 Subaru Impreza WRX STI Imported",
     "mod": "'95 Subaru Impreza WRX STI",
     "id": "95impreza",
-    "speed": 149,
+    "speed": 165,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3647735736",
     "img": ""
   },
@@ -619,7 +619,7 @@ const vehicles = [
     "name": "'96 Mitsubishi Lancer EVO IV Imported",
     "mod": "'96 Mitsubishi Lancer EVO IV",
     "id": "96lancerEVO",
-    "speed": 148,
+    "speed": 180,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3647736504",
     "img": ""
   },
