@@ -435,7 +435,7 @@ const vehicles = [
     "name": "'84 Cadillac Gage LAV-300 APC",
     "mod": "'84 Cadillac Gage LAV-300",
     "id": "84gageV300apc",
-    "speed": 77,
+    "speed": 120,
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3171184800",
     "img": "https://images.steamusercontent.com/ugc/2440458973134911054/0AA8BC63A62D910101BA83D27FC98B52B7B1EC16/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false"
   },
