@@ -5,6 +5,73 @@ const sort = document.querySelector('#sort');
 const count = document.querySelector('#count');
 const compareNames = (a, b) => a.localeCompare(b, 'es', { numeric: true });
 const normalize = (value) => value.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
+const garageList = document.querySelector('#garage-list');
+const garageEmpty = document.querySelector('#garage-empty');
+const garageStatus = document.querySelector('#garage-status');
+const garageKey = 'sinaloa:garage:v1';
+const bySpeed = (a, b) => b.speed - a.speed || compareNames(a.name, b.name);
+
+function readGarage() {
+  try {
+    const stored = JSON.parse(localStorage.getItem(garageKey));
+    return new Set(Array.isArray(stored) ? stored : []);
+  } catch {
+    return new Set();
+  }
+}
+
+let garage = readGarage();
+
+function setGarageVehicle(vehicle, add) {
+  const updated = new Set(garage);
+  if (add) updated.add(vehicle.id);
+  else updated.delete(vehicle.id);
+  try {
+    localStorage.setItem(garageKey, JSON.stringify([...updated]));
+  } catch {
+    garageStatus.textContent = 'El navegador no permitió guardar el cambio.';
+    return false;
+  }
+  garage = updated;
+  garageStatus.textContent = add ? 'Carro añadido al garaje.' : 'Carro retirado del garaje.';
+  renderGarage();
+  return true;
+}
+
+function updateGarageButton(button, vehicle) {
+  const saved = garage.has(vehicle.id);
+  button.setAttribute('aria-pressed', String(saved));
+  button.textContent = saved ? 'En mi garaje' : 'Añadir a mi garaje';
+}
+
+function renderGarage() {
+  const saved = vehicles.filter((vehicle) => garage.has(vehicle.id)).sort(bySpeed);
+  garageEmpty.hidden = saved.length > 0;
+  garageList.replaceChildren(...saved.map((vehicle) => {
+    const item = document.createElement('li');
+    const row = document.createElement('div');
+    row.className = 'garage-row';
+    const name = document.createElement('span');
+    name.textContent = vehicle.name;
+    const speed = document.createElement('strong');
+    speed.textContent = vehicle.speed + ' km/h';
+    const remove = document.createElement('button');
+    remove.type = 'button';
+    remove.className = 'garage-action';
+    remove.textContent = 'Quitar';
+    remove.setAttribute('aria-label', 'Quitar ' + vehicle.name + ' del garaje');
+    remove.addEventListener('click', () => {
+      if (setGarageVehicle(vehicle, false)) {
+        render();
+        (garageList.querySelector('button') || search).focus();
+      }
+    });
+    row.append(name, speed, remove);
+    item.append(row);
+    return item;
+  }));
+}
+
 for (const name of [...new Set(vehicles.map((vehicle) => vehicle.mod))].sort(compareNames)) {
   mod.add(new Option(name, name));
 }
@@ -40,6 +107,16 @@ function card(vehicle) {
     link.textContent = 'Ver mod en Steam';
     details.append(link);
   }
+  const garageButton = document.createElement('button');
+  garageButton.type = 'button';
+  garageButton.className = 'garage-action';
+  updateGarageButton(garageButton, vehicle);
+  garageButton.addEventListener('click', () => {
+    if (setGarageVehicle(vehicle, !garage.has(vehicle.id))) {
+      updateGarageButton(garageButton, vehicle);
+    }
+  });
+  details.append(garageButton);
   article.append(photo, details);
   return article;
 }
@@ -63,3 +140,11 @@ mod.addEventListener('change', render);
 sort.addEventListener('change', render);
 render();
 
+renderGarage();
+window.addEventListener('storage', (event) => {
+  if (event.key === garageKey || event.key === null) {
+    garage = readGarage();
+    renderGarage();
+    render();
+  }
+});
